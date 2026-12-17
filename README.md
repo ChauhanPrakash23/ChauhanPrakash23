@@ -59,7 +59,7 @@
   <!-- Add your own links below, then remove these comment markers
   <a href="https://linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
   --> 
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Cp4472304@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-cp4472304@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
  
 </p>
 
