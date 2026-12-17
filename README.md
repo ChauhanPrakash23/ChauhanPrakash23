@@ -31,13 +31,11 @@
 
 ### 📌 Featured Projects
 
-<!-- featured-projects:start -->
 | Project | Description | Tech |
 |---|---|---|
-| [**zenhabit-pro**](https://github.com/ChauhanPrakash23/zenhabit-pro) | — | TypeScript |
-| [**HabitTracker**](https://github.com/ChauhanPrakash23/HabitTracker) | to track habits | — |
-| [**webdevloper**](https://github.com/ChauhanPrakash23/webdevloper) | just for fun & learning | HTML |
-<!-- featured-projects:end -->
+| [**zenhabit-pro**](https://github.com/ChauhanPrakash23/zenhabit-pro) | A polished habit app to build better routines | TypeScript |
+| [**HabitTracker**](https://github.com/ChauhanPrakash23/HabitTracker) | Simple tracker to track daily habits | — |
+| [**webdevloper**](https://github.com/ChauhanPrakash23/webdevloper) | Fun and learning playground | HTML |
 
 ---
 
@@ -61,7 +59,7 @@
   <!-- Add your own links below, then remove these comment markers
   <a href="https://linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
   --> 
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-cp4472304@gmail.com-D14836?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-cp4472304@gmail.com-D14836?style=for-the-badge&logoColor=white" /></a>
  
 </p>
 
