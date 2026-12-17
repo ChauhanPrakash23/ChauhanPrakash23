@@ -34,10 +34,9 @@
 <!-- featured-projects:start -->
 | Project | Description | Tech |
 |---|---|---|
-| [**zenhabit-pro**](https://github.com/ChauhanPrakash23/zenhabit-pro) | A polished habit app to build better routines | TypeScript |
-| [**HabitTracker**](https://github.com/ChauhanPrakash23/HabitTracker) | Simple tracker to track daily habits | — |
-| [**sbccas**](https://github.com/ChauhanPrakash23/sbccas) | Sutex Bank College of Computer Applications & Science | — |
-| [**webdevloper**](https://github.com/ChauhanPrakash23/webdevloper) | Fun and learning playground | HTML |
+| [**zenhabit-pro**](https://github.com/ChauhanPrakash23/zenhabit-pro) | — | TypeScript |
+| [**HabitTracker**](https://github.com/ChauhanPrakash23/HabitTracker) | to track habits | — |
+| [**webdevloper**](https://github.com/ChauhanPrakash23/webdevloper) | just for fun & learning | HTML |
 <!-- featured-projects:end -->
 
 ---
