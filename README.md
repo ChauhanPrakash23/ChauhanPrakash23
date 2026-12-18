@@ -17,13 +17,13 @@
  
 ## 🚀 About Me
  
-- 🎓 Studying **Computer Applications & Science** at **Sutex Bank College of Computer Applications & Science**
+- 🎓 Completed **Computer Applications & Science** at **Sutex Bank College of Computer Applications & Science**
 - 🔭 Currently working on **ZenHabit Pro** and **HabitTracker**
 - 🌱 Learning **TypeScript**, **React** and modern web development
 - 💬 Ask me about **HTML, CSS, JavaScript and TypeScript**
 - ⚡ Fun fact: I build things "just for fun & learning"
 - 🎯 Interested in thoughtful UI, productivity tools and responsive web experiences
- 
+- 👩‍💻 Like to creativity using AI 
 ---
  
 ## 🛠️ Tech Stack
